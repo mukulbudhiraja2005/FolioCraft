@@ -162,11 +162,10 @@ export default function LandingPage() {
                   <button
                     key={tpl.id}
                     onClick={() => setHeroTemplate(tpl.id)}
-                    className={`px-3 py-1 rounded-lg text-xs font-medium whitespace-nowrap transition cursor-pointer ${
-                      heroTemplate === tpl.id
+                    className={`px-3 py-1 rounded-lg text-xs font-medium whitespace-nowrap transition cursor-pointer ${heroTemplate === tpl.id
                         ? 'bg-indigo-600 text-white shadow'
                         : 'bg-white/5 text-slate-300 hover:bg-white/10'
-                    }`}
+                      }`}
                   >
                     {tpl.name}
                   </button>
@@ -499,7 +498,8 @@ export default function LandingPage() {
               <Code2 className="w-4 h-4 text-indigo-400" />
               FolioCraft SaaS Portfolio Builder
             </div>
-            <p>© 2026 FolioCraft. Built with Next.js, Express &amp; MongoDB.</p>
+            <p>© 2026 FolioCraft.</p>
+            <p>for more info. please contact 9817366024 (Mukul)</p>
           </div>
         </div>
       </footer>
